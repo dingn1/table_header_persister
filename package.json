@@ -17,7 +17,7 @@
     "bell-on-bundler-error-plugin": "1.0.8",
     "del": "1.2.1",
     "factor-bundle": "2.5.0",
-    "glob": "5.0.15",
+    "glob": "14.0.6",
     "gulp": "3.9.1",
     "gulp-cached": "1.1.0",
     "gulp-debug": "2.1.2",
